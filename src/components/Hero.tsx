@@ -23,10 +23,6 @@ export const Hero: React.FC<HeroProps> = ({ onGetStarted }) => {
           
           {/* Left Text Content */}
           <div className="lg:col-span-6 space-y-6 text-center lg:text-left">
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#FFC244]/20 text-[#1F1F1F] text-xs font-extrabold uppercase tracking-wider">
-              <span>📍 Cotonou, Bénin</span>
-            </div>
-
             <h1 className="text-4xl sm:text-5xl lg:text-6xl xl:text-[62px] font-extrabold text-[#1F1F1F] leading-[1.15] tracking-tight">
               Vos Repas Préférés <br className="hidden sm:inline" />
               Livrés Rapidement à <span className="text-[#FFC244]">Cotonou</span>

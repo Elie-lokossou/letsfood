@@ -105,13 +105,13 @@ export const ADVANTAGES: AdvantageItem[] = [
 ];
 
 export const HERO_IMAGES = {
-  mainSalad: '/images/bowl_saumon.jpg',
-  cevicheSoup: '/images/ramen_fusion.jpg',
-  salmonBroccoli: '/images/poulet_braise_alloco.jpg',
+  mainSalad: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80',
+  cevicheSoup: 'https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=80',
+  salmonBroccoli: 'https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=800&q=80',
 };
 
 export const CUSTOMER_COLLAGE = [
-  '/images/poulet_braise_alloco.jpg',
-  '/images/ramen_fusion.jpg',
-  '/images/chawarma_poulet.jpg',
+  'https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80',
+  'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80',
+  'https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80',
 ];

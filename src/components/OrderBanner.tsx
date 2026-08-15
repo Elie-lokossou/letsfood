@@ -9,30 +9,26 @@ export const OrderBanner: React.FC = () => {
     <section className="py-12 lg:py-16 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl bg-[#18181B] min-h-[340px] flex items-center justify-center p-8 sm:p-12 md:p-16 border border-amber-500/20">
+        <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl bg-black min-h-[340px] flex items-center justify-center p-8 sm:p-12 md:p-16">
           
-          {/* Background Image with Dark Gradient Overlay */}
+          {/* Background Image - Sharp, Clear and Vibrant */}
           <div className="absolute inset-0 z-0">
             <img
-              src="/images/cta_banner_bg.jpg"
+              src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=80"
               alt="Assortiment de plats gastronomiques Let'sFood"
               referrerPolicy="no-referrer"
-              className="w-full h-full object-cover opacity-35 hover:scale-105 transition-transform duration-700"
+              className="w-full h-full object-cover opacity-80 hover:scale-105 transition-transform duration-700"
             />
-            <div className="absolute inset-0 bg-gradient-to-r from-black/90 via-black/75 to-black/90" />
+            <div className="absolute inset-0 bg-gradient-to-r from-black/75 via-black/55 to-black/75" />
           </div>
 
           {/* Centered Content */}
           <div className="relative z-10 text-center space-y-6 max-w-2xl mx-auto">
-            <span className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-[#FFC244]/20 border border-[#FFC244]/30 text-[#FFC244] text-xs font-extrabold uppercase tracking-wider">
-              🚀 Service Rapide & Efficace
-            </span>
-
-            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold text-white leading-tight tracking-tight">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold text-white leading-tight tracking-tight drop-shadow-md">
               Envie d'un Repas Savoureux Livré Chez Vous ?
             </h2>
 
-            <p className="text-gray-300 text-sm sm:text-base font-medium max-w-lg mx-auto leading-relaxed">
+            <p className="text-gray-200 text-sm sm:text-base font-medium max-w-lg mx-auto leading-relaxed drop-shadow-sm">
               Passez votre commande en direct et en quelques secondes via notre service WhatsApp. Vos plats sont cuisinés à la demande et livrés rapidement à Cotonou.
             </p>
 
