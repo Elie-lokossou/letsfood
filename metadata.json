@@ -1,0 +1,6 @@
+{
+  "name": "Let'sFood",
+  "description": "Reproduction fidèle de la maquette Let'sFood - Service de livraison de repas rapide",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

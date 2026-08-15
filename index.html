@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      (function() {
+        try {
+          var origFetch = window.fetch;
+          var customFetch = null;
+          Object.defineProperty(window, 'fetch', {
+            get: function() {
+              return customFetch || origFetch;
+            },
+            set: function(val) {
+              customFetch = val;
+            },
+            configurable: true,
+            enumerable: true
+          });
+        } catch (e) {}
+      })();
+    </script>
+    <title>Let'sFood Cotonou - Restaurant & Livraison Rapide au Bénin</title>
+    <meta name="description" content="Vos repas préférés livrés rapidement à Cotonou, Bénin. Plats gourmands faits maison, grillades, chawarmas et spécialités livrés chez vous ou au bureau." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  </head>
+  <body class="font-['Plus_Jakarta_Sans',sans-serif] bg-white text-[#1F1F1F] antialiased selection:bg-[#FFC244] selection:text-black">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
