@@ -70,8 +70,11 @@ export const SearchModal: React.FC<SearchModalProps> = ({
                     <h4 className="font-extrabold text-sm text-[#1F1F1F]">
                       {item.name}
                     </h4>
-                    <span className="text-xs text-gray-500 capitalize">
-                      {item.category} • {item.price.toLocaleString('fr-FR')} FCFA
+                    <p className="text-xs text-gray-500 font-medium truncate max-w-xs">
+                      {item.subtitle}
+                    </p>
+                    <span className="text-xs font-bold text-[#FF9F29]">
+                      {item.price.toLocaleString('fr-FR')} FCFA
                     </span>
                   </div>
                 </div>

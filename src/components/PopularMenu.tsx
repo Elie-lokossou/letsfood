@@ -19,10 +19,10 @@ export const PopularMenu: React.FC<PopularMenuProps> = ({
 
   const categories = [
     { id: 'all', label: 'Tous les plats' },
+    { id: 'grill', label: 'Grillades & Spécialités' },
     { id: 'ramen', label: 'Ramens' },
-    { id: 'salad', label: 'Salades' },
-    { id: 'sandwich', label: 'Sandwichs' },
     { id: 'pasta', label: 'Pâtes' },
+    { id: 'salad', label: 'Salades' },
   ];
 
   const filteredItems = items.filter((item) =>

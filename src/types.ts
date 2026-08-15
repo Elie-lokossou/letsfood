@@ -4,7 +4,7 @@ export interface MenuItem {
   subtitle: string;
   price: number;
   image: string;
-  category: 'ramen' | 'salad' | 'sandwich' | 'pasta' | 'all';
+  category: 'ramen' | 'salad' | 'sandwich' | 'grill' | 'pasta' | 'all';
   rating: number;
   isFavorite?: boolean;
 }

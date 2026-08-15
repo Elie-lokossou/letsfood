@@ -4,6 +4,7 @@ import { Hero } from './components/Hero';
 import { HowItWorks } from './components/HowItWorks';
 import { PopularMenu } from './components/PopularMenu';
 import { Testimonials } from './components/Testimonials';
+import { OrderBanner } from './components/OrderBanner';
 import { Footer } from './components/Footer';
 import { CartDrawer } from './components/CartDrawer';
 import { SearchModal } from './components/SearchModal';
@@ -108,6 +109,9 @@ export default function App() {
 
       {/* Testimonials ("Pourquoi nous choisir") */}
       <Testimonials />
+
+      {/* Direct Order CTA Banner */}
+      <OrderBanner />
 
       {/* Footer */}
       <Footer />
